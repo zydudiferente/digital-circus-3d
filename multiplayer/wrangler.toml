@@ -1,0 +1,11 @@
+name = "digital-circus-multiplayer"
+main = "digital_circus_3d_v50_multiplayer_worker.js"
+compatibility_date = "2026-12-12"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "CircusRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CircusRoom"]
